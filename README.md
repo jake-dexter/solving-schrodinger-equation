@@ -1,4 +1,4 @@
-# Schrödinger Equation Solver ⚛️  
+# Schrödinger Equation Solver
 *Numerical solutions of the time-dependent and time-independent Schrödinger equation using finite difference and Crank–Nicolson methods.*  
 
 ## Overview  
